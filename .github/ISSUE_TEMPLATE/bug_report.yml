@@ -1,0 +1,35 @@
+name: "🐛 버그 제보 / Bug Report"
+description: "오류, UI 깨짐, 동작 이상을 제보해 주세요. / Report a bug, Lua error, or UI issue."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "Devlock 버전 / Addon Version"
+      placeholder: "예: v1.1.5"
+    validations:
+      required: false
+  - type: input
+    id: class_spec
+    attributes:
+      label: "직업 / 특성 (Class / Spec)"
+      placeholder: "예: 흑마법사 (고통) / 마법사 (냉기)"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: "발생한 문제 / What happened?"
+      description: "어떤 상황에서 어떤 문제가 발생했는지 편하게 적어주세요. (스크린샷 붙여넣기 가능)"
+      placeholder: "예: 5인 파티에서 ..."
+    validations:
+      required: true
+  - type: textarea
+    id: lua_error
+    attributes:
+      label: "Lua 에러 로그 (있다면 / Optional)"
+      description: "BugSack 또는 채팅창에 뜬 에러 메시지가 있으면 붙여넣어 주세요."
+      render: text
+    validations:
+      required: false
