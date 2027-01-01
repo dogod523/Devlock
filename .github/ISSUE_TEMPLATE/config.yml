@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "CurseForge — Devlock 다운로드 & 댓글"
+    url: https://www.curseforge.com/wow/addons/devlock
+    about: "CurseForge 프로젝트 페이지에서 최신 버전 다운로드 및 댓글 남기기"
