@@ -1,0 +1,13 @@
+name: "💡 기능 제안 & 피드백 / Feature Request"
+description: "새 기능 아이디어, UI 개선, 편의 기능 요청 / Suggest a new feature or UI improvement."
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "원하는 기능이나 개선점 / Your suggestion"
+      description: "어떤 기능이 있으면 좋을지 자유롭게 적어주세요! (스크린샷 첨부 가능)"
+      placeholder: "예: ..."
+    validations:
+      required: true
